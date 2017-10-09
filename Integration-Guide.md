@@ -9,7 +9,14 @@ Integration Guide:
 2. Use RegisterMenuEntry API:
 
    ```
+   --for keyboard mode, gamepad mode will show 'Empty'
+   function QuickMenu.RegisterKeyboardMenuEntry(addonName, entryKey, showName, icon, callback)
+
+   --for gamepad mode, keyboard mode will show 'Empty'
    function QuickMenu.RegisterMenuEntry(addonName, entryKey, showName, iconKeyboard, iconGamepad, callback)
+
+   --for both keyboard mode and gamepad mode
+   function QuickMenu.RegisterGamepadMenuEntry(addonName, entryKey, showName, icon, callback)
    ```
 
    *addonName and entryKey are used only for identification, they are combined to a single string to be used as a key. The key should not be duplicated with others.*
@@ -26,5 +33,4 @@ Integration Guide:
        end
    ```
 
-   ​
-
+ 
