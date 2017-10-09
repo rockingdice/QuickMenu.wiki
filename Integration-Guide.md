@@ -1,12 +1,12 @@
 Integration Guide:
 
-1. Add Optional Depends On:
+1. Add Optional Depends On in your add-on txt file:
 
    ```
    ## OptionalDependsOn: QuickMenu
    ```
 
-2. Use RegisterMenuEntry API:
+2. Use RegisterMenuEntry API in the initialization:
 
    ```
    --for keyboard mode, gamepad mode will show 'Empty'
